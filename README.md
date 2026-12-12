@@ -10,6 +10,8 @@ As a part of the Winter Institute of Soft an Continuum Robotics program (WISCr),
 
 **Final outcome:** A pneumatically actuated model, made of McKibben Muscles, simulating the monotaxic movement of Snails caused by their muscular constructions (leading to Pedal Waves).
 
+**Presentation link:** https://docs.google.com/presentation/d/1LNNMEXF1dPeNHOdZvu1mV2xEUgICepDa3SuB17oBnyk/edit?slide=id.h2f147addf1abefdf_0_96#slide=id.h2f147addf1abefdf_0_96
+
 We explored several designs, and the actuation of the McKibben Muscle, via pneumatic means, seemed the most appealing, using which we tried to replicate the pedal wave motion that Snails exhibit during the process of their motion. This type of motion has 4 steps to it:
 **Movement cycle of snail:**
   1. Attachment: foot establishes contact with surface through mucus layer, most of the foot remains stationary.
