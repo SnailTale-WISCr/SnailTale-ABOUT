@@ -3,8 +3,11 @@
 As a part of the Winter Institute of Soft an Continuum Robotics program (WISCr), at IIT Gandhinager, we decided to explore the field of bio-mimicry  and got to replicate the monotaxic movement  of Snails, via the use of McKibben Muscles and pneumatic actuation.
 
 **Team members: N. S. Priyamahitha, Hasini Krishna, Piyush Kumar, Harinath S**
+
 **Dates:** (7/12/26-12/12/26) (of the WISCr Workshop)
+
 **Project goal:** To study monotaxic motion and its application, specifically of Gastropods like Snails
+
 **Final outcome:** A pneumatically actuated model, made of McKibben Muscles, simulating the monotaxic movement of Snails caused by their muscular constructions (leading to Pedal Waves).
 
 We explored several designs, and the actuation of the McKibben Muscle, via pneumatic means, seemed the most appealing, using which we tried to replicate the pedal wave motion that Snails exhibit during the process of their motion. This type of motion has 4 steps to it:
